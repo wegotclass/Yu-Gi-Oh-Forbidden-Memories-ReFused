@@ -21,12 +21,4 @@ Thank you to the Yu-Gi-Oh! Forbidden Memories Recompiled Discord community for t
 
 ## Forbidden Memories
 
-Reforged is a fan modification made out of appreciation for the original Yu-Gi-Oh! Forbidden Memories game and the work of its creators. It is not affiliated with or endorsed by Konami or the original rights holders. The original game, characters and associated intellectual property remain with their respective rights holders.
-
-## Reforged contributors
-
-Thank you to the people who have contributed design ideas, research, development, testing and feedback. Individual public credit names and attribution requirements will be confirmed before release.
-
-## Rights and notices
-
-The Yu-Gi-Oh! Forbidden Memories Recompiled project's licence is limited to specified components and does not cover the original game or its data. Applicable third-party notices will accompany any material redistributed with Reforged. This acknowledgement is not a grant of permission or a blanket licence for the mod.
+Thank you to Konami and everyone who worked on the original Yu-Gi-Oh! Forbidden Memories. You gave us a game that’s still a joy to experiment with all these years later.
