@@ -21,4 +21,4 @@ Thank you to the Yu-Gi-Oh! Forbidden Memories Recompiled Discord community for t
 
 ## Forbidden Memories
 
-Thank you to Konami and everyone who worked on the original Yu-Gi-Oh! Forbidden Memories. You gave us a game that’s still a joy to experiment with all these years later.
+Thank you to Konami and everyone who worked on the original Yu-Gi-Oh! Forbidden Memories for giving us something that's this inexplicably fun to play and experiment with all these years later.
