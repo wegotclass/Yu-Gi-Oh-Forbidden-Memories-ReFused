@@ -20,7 +20,7 @@ With more importance placed on Guardian Stars, I've also adjusted those of most 
 
 ## Fusion Hints
 
-To make discovering and understanding fusions more intuitive, I've added fusion hints to the descriptions of cards that can be created through fusion.
+To make discovering and understanding fusions more intuitive, I've added fusion hints to the descriptions of cards that can be created through fusion. The idea is similar to how Fusion Monsters in the Yu-Gi-Oh! TCG list their Fusion Materials.
 
 When you discover a new fusion, you can check the resulting monster's description to understand why the combination worked and how to recreate it.
 
