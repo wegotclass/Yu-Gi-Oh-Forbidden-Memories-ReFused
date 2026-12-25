@@ -17,7 +17,6 @@ Thank you to Unchiga for creating Yu-Gi-Oh! Forbidden Memories Recompiled and to
 Thank you to the Yu-Gi-Oh! Forbidden Memories Recompiled Discord community for the inspiration. Special thanks to Varlinx for their *More Fusions* mod, a particular source of inspiration for Reforged.
 
 - [Yu-Gi-Oh! Forbidden Memories Recompiled project](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled)
-- [memories-decomp project](https://github.com/krystalgamer/memories-decomp)
 
 ## Forbidden Memories
 
