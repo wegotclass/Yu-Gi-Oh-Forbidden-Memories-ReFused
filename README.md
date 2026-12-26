@@ -10,29 +10,7 @@ I also wanted to make fusion a viable way of progressing throughout the entire g
 
 Rather than relying on powerful card drops, the same small group of fusions and equips to progress through the later stages of the game, I've designed the fusion system to provide progression routes towards most of the game's most powerful monsters, including Ritual Monsters.
 
-## Fusions
-
-I've expanded on a number of fusion mechanics already present in the original game.
-
-Monster types, Guardian Stars and attributes form the basis of many fusions. Distinctive characteristics and specific pairs of monsters open up more specialised combinations.
-
-With more importance placed on Guardian Stars, I've also adjusted those of most monsters to better reflect the theme of each card.
-
-## Fusion Hints
-
-To make discovering and understanding fusions more intuitive, I've added fusion hints to the descriptions of cards that can be created through fusion. The idea is similar to how Fusion Monsters in the Yu-Gi-Oh! TCG list their Fusion Materials.
-
-When you discover a new fusion, you can check the resulting monster's description to understand why the combination worked and how to recreate it.
-
-Equally, if an opponent plays a particularly powerful monster, you can check its description to see how you might be able to make it yourself.
-
-## Replayability
-
-The intention is for the cards you start with, the cards you acquire and the fusions you discover along the way to influence the way you build your deck and progress through the game.
-
-Different monster types have different strengths, relationships and progression routes, giving you a reason to experiment with cards you might otherwise have overlooked and to try something different on subsequent playthroughs.
-
-Read more about the [changes from the original game](docs/Changes-from-Vanilla.md) or see the spoiler-free [Guardian Star guide](docs/Guardian-Stars.md).
+Read more about the [changes from the original game](docs/Changes-from-Vanilla.md) and [Guardian Star guide](docs/Guardian-Stars.md) for an overview of how Reforged works.
 
 ## Getting started
 
@@ -51,7 +29,7 @@ If you've encountered a bug, please [raise an issue on GitHub](https://github.co
 
 ## Optional gameplay references
 
-The [reference section](reference/README.md) is for players who prefer detailed information. You do not need to consult recipe tables to begin exploring.
+Use the [reference section](reference/README.md) if you'd like to explore the full list of fusions available in Reforged.
 
 ## Credits
 
