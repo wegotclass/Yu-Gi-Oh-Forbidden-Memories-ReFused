@@ -1,6 +1,8 @@
 # Yu-Gi-Oh! Forbidden Memories: Reforged
 
-> **Private pre-release draft.** This is not a release announcement or a tested compatibility guarantee.
+[Downloads](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/releases) · [Installation](docs/Installation.md) · [What's changed](docs/Changes-from-Vanilla.md) · [Guardian Stars](docs/Guardian-Stars.md) · [Fusion Catalogue (spoilers)](reference/README.md)
+
+I wanted to bring back the feeling of discovering fusions for the first time, while keeping the monsters, rules and familiar feel of the original game.
 
 Reforged is a fan-made mod for [Yu-Gi-Oh! Forbidden Memories Recompiled](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled), with a focus on replayability, deck building, experimentation and the discovery of new fusions.
 
@@ -14,7 +16,9 @@ Read more about the [changes from the original game](docs/Changes-from-Vanilla.m
 
 ## Getting started
 
-Download links and supported Yu-Gi-Oh! Forbidden Memories Recompiled versions will be confirmed with the first public release. Reforged is a mod, not a standalone copy of the game.
+You'll need Yu-Gi-Oh! Forbidden Memories Recompiled and your own compatible original game disc image. Reforged is a free mod, not a standalone game or a PS1 patch.
+
+On the [Releases page](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/releases), open the latest release and choose the **Reforged mod ZIP** under **Assets**, not either of GitHub's **Source code** archives. Check the release notes for tested versions and platforms.
 
 - [Installation — Windows, Linux, macOS and Android](docs/Installation.md)
 - [Updating Reforged](docs/Updating.md)
@@ -29,7 +33,7 @@ If you've encountered a bug, please [raise an issue on GitHub](https://github.co
 
 ## Optional gameplay references
 
-Use the [reference section](reference/README.md) if you'd like to explore the full list of fusions available in Reforged.
+Use the [reference section (spoilers)](reference/README.md) if you'd like to explore the full list of fusions available in Reforged.
 
 ## Credits
 

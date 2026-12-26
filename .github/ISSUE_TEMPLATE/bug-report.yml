@@ -4,7 +4,7 @@ title: "[Bug]: "
 body:
   - type: markdown
     attributes:
-      value: Please check the known issues and troubleshooting guide first. Do not attach original game files, personal information or unnecessary files.
+      value: Please search existing Issues first. For setup problems, check the [installation guide](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/blob/main/docs/Installation.md) and [updating guide](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/blob/main/docs/Updating.md). Do not attach original game files, personal information or unnecessary files.
   - type: input
     id: reforged-version
     attributes:

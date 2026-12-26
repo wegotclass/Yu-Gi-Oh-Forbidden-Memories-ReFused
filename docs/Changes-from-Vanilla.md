@@ -1,7 +1,5 @@
 # Changes from the original game
 
-> **Private pre-release draft.** The changes below describe the current design and playtest scope. The final release will be checked against the actual package.
-
 ## Fusions
 
 I've redesigned the fusion network to give more monsters and monster types a useful role in deck building, and to provide more viable ways of progressing through the game.

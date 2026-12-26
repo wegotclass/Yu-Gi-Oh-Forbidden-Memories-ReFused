@@ -1,7 +1,5 @@
 # Credits and acknowledgements
 
-> **Private pre-release draft.** This is not a release announcement or a tested compatibility guarantee.
-
 ## Reforged
 
 **Created and designed by WeGotClass**

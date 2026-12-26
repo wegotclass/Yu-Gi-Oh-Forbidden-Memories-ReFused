@@ -14,6 +14,19 @@ Check the Reforged release notes for supported versions and platforms. Use the [
 
 ## Install Reforged
 
-Once the original game runs, download the Reforged ZIP from the Reforged release page. Follow the [official mod installation instructions](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/blob/master/notes/modding.md) for your platform. See the [mod manager guide](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/blob/master/notes/mods-window.md) for help enabling Reforged and checking which version is active.
+Once the original game runs, download the **Reforged mod ZIP** under **Assets** on the [Releases page](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/releases). Skip the **Source code** downloads.
 
-[Support and bug reporting](../README.md#support-and-bug-reporting)
+- **Windows:** Extract the ZIP into your mods folder so that `mod.json` sits directly inside the Reforged folder. Restart the game.
+- **Android:** Leave the ZIP intact. Open **Game → Mods → Import mod...** and select the ZIP.
+
+In **Game → Mods**, enable Reforged and apply your changes. Check that the version shown matches the release you downloaded. For your first run, disable other mods that change fusions, card data or rewards so they don't override Reforged.
+
+For other platforms and custom folders, follow the [official mod installation instructions](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/blob/master/notes/modding.md) for your platform. See the [mod manager guide](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/blob/master/notes/mods-window.md) for help enabling Reforged and checking which version is active.
+
+## Your first duel
+
+For the intended progression, I recommend starting a new game. Your gameplay and visual settings are up to you.
+
+Try pairing monsters that share a theme, even if their types differ. When a fusion works, read the resulting card's description for clues about how to make it again. If a hint mentions a Guardian Star, check the first Star listed on the ingredient, not the one you chose for battle.
+
+[Feedback, questions and bug reports](../README.md#feedback-questions-and-bug-reports)

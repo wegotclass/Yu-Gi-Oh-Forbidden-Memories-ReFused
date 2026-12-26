@@ -6,4 +6,6 @@ On desktop, close the game and **delete the entire old Reforged folder, includin
 
 On Android, use **Remove** if you imported Reforged through the app. If you installed it in a custom mods folder, delete the entire old Reforged folder and its contents there.
 
+[Reinstall Reforged](Installation.md#install-reforged) and check the active version in **Game → Mods**.
+
 See the official Yu-Gi-Oh! Forbidden Memories Recompiled guides to [managing and removing mods](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/blob/master/notes/mods-window.md) and [installing mods](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/blob/master/notes/modding.md).
