@@ -41,15 +41,13 @@ Download links and supported Yu-Gi-Oh! Forbidden Memories Recompiled versions wi
 - [Installation — Windows, Linux, macOS and Android](docs/Installation.md)
 - [Updating Reforged](docs/Updating.md)
 
-## Support and bug reporting
+## Feedback, Questions and Bug Reports
 
-For help with Yu-Gi-Oh! Forbidden Memories Recompiled itself, visit the [current project's community and support section](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled#community).
+I'm always interested in hearing your thoughts on Reforged and how it could be improved.
 
-For help getting started, see [Installation](docs/Installation.md) or [Updating](docs/Updating.md). If you're still stuck or something looks wrong in a duel, search this repository's **Issues** for an existing report. If you can't find one, choose **New issue** and use the bug report form.
+If you have any questions, feedback or suggestions, come and join the [Yu-Gi-Oh! Forbidden Memories Recompiled Discord](https://discord.gg/8eQG39tEDS) and look for Reforged in the Mods channel.
 
-Include your platform, Reforged and Yu-Gi-Oh! Forbidden Memories Recompiled versions, other enabled mods, what you did, what you expected and what happened. For installation problems, mention whether this was a first install or an update.
-
-Screenshots can help. Please leave out personal information, save files and game files.
+If you've encountered a bug, please [raise an issue on GitHub](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/issues) so I can investigate and keep track of it.
 
 ## Optional gameplay references
 
