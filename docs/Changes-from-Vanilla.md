@@ -8,6 +8,8 @@ Many fusions depend on monster types, Guardian Stars and attributes. Distinctive
 
 A single pairing of types can lead to several different results. On these fusion routes, the strength of the ingredients determines which result is available. A stronger ingredient can put the next monster in the sequence within reach.
 
+For an overview of the themes behind each monster type, see the [Fusion Guide (light spoilers)](Fusion-Guide.md).
+
 ## Guardian Stars
 
 I've adjusted the Guardian Stars of most monsters to better reflect the theme of each card. Guardian Stars now play a greater role in determining which monsters can fuse together. When a fusion calls for a Guardian Star, it is the first Star listed on the card that counts.
