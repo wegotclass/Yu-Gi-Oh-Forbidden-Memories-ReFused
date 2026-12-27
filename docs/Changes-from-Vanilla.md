@@ -10,6 +10,8 @@ A single pairing of types can lead to several different results. On these fusion
 
 For an overview of the themes behind each monster type, see the [Fusion Guide (light spoilers)](Fusion-Guide.md).
 
+If you'd like to see which monsters qualify for particular fusion characteristics without learning exact recipes, see the [Characteristics Guide (moderate spoilers)](../reference/Characteristics-Guide.md).
+
 ## Guardian Stars
 
 I've adjusted the Guardian Stars of most monsters to better reflect the theme of each card. Guardian Stars now play a greater role in determining which monsters can fuse together. When a fusion calls for a Guardian Star, it is the first Star listed on the card that counts.
