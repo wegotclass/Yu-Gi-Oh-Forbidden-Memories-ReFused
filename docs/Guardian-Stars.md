@@ -1,6 +1,6 @@
 # Guardian Stars
 
-Every monster has two Guardian Stars. In battle, the Star you choose matters. For fusions that require a Guardian Star, only the first Star listed on the card counts, regardless of which one you choose in battle.
+Every monster has two Guardian Stars. In battle, the Star you choose matters. For fusions that require a Guardian Star, the first Star listed on the card normally counts, regardless of which one you choose in battle.
 
 ## Battle advantage
 
