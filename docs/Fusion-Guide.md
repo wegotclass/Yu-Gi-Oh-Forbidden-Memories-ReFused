@@ -88,4 +88,6 @@ Winged Beasts often represent flight, freedom and the powers of the air associat
 
 Zombie fusions explore reanimation and the transformation of creatures into undead forms. Warriors can rise again as undead soldiers, whilst magic, mechanical components and vegetation can give rise to other forms of undeath. Zombies are predominantly associated with the Moon and complement darker, more sinister deck themes.
 
+For a more detailed reference showing which monsters qualify for particular characteristics, without revealing exact recipes, see the [Characteristics Guide (moderate spoilers)](../reference/Characteristics-Guide.md).
+
 <!-- Release gate: reconcile this approved guide against the final v1.0.0 gameplay snapshot before publication. -->
