@@ -6,7 +6,7 @@ Already have Reforged installed? Follow [Updating](Updating.md) instead.
 
 ## Install Yu-Gi-Oh! Forbidden Memories Recompiled
 
-Check the Reforged release notes for supported versions and platforms. Use the [official Yu-Gi-Oh! Forbidden Memories Recompiled releases](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/releases) and the project's documentation for your platform:
+The v1.0.0 candidate declares mod API 9. Check the Reforged release notes for the Recompiled versions actually tested; a matching API alone does not guarantee compatibility. Use the [official Yu-Gi-Oh! Forbidden Memories Recompiled releases](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/releases) and the project's documentation for your platform:
 
 - [Windows and Linux setup](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/blob/master/README.md#play)
 - [macOS build guide (Apple Silicon)](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/blob/master/notes/macos-build.md)
@@ -25,8 +25,8 @@ For other platforms and custom folders, follow the [official mod installation in
 
 ## Your first duel
 
-For the intended progression, I recommend starting a new game. Your gameplay and visual settings are up to you.
+For the intended progression, I recommend starting a new game. For the intended Reforged experience, try the Fusion Helper and 10-card drops if your Recompiled build offers them. Your gameplay and visual settings are up to you.
 
-Try pairing monsters that share a theme, even if their types differ. When a fusion works, read the resulting card's description for clues about how to make it again. If a hint mentions a Guardian Star, check the first Star listed on the ingredient, not the one you chose for battle.
+Try pairing monsters that share a theme, even if their types differ. When a fusion works, read the resulting card's description for clues about how to make it again. If a hint mentions a Guardian Star, start by checking the first Star listed on the ingredient, not the one you chose for battle.
 
 [Feedback, questions and bug reports](../README.md#feedback-questions-and-bug-reports)
