@@ -6,4 +6,8 @@ For thematic advice without specific fusion results, see the [Fusion Guide (ligh
 
 To look up monster characteristics without revealing exact recipes, see the [Characteristics Guide (moderate spoilers)](Characteristics-Guide.md).
 
-The interactive catalogue is not yet available here. When it’s ready, you’ll be able to browse by monster type or search by name, card number, attribute, Guardian Stars, ATK and DEF.
+[Download the Fusion Catalogue (HTML)](Fusion-Catalogue.html)
+
+Open the downloaded HTML in your browser. Browse by monster type or search by name, card number, attribute, Guardian Stars, ATK and DEF. Other card combinations are listed separately at the bottom.
+
+> Candidate reference: exact TEST15 effective network; final release acceptance pending.
