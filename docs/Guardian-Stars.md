@@ -31,3 +31,5 @@ The affinities below describe how I interpret the Stars in Reforged. They’re t
 | ♅ Uranus | Earth | Earth, stone, minerals and the physical land |
 | ♇ Pluto | Thunder | Lightning, electricity and electrical energy |
 | ♆ Neptune | Water | Water, aquatic environments and the creatures that inhabit them |
+
+For an idea of how these themes influence fusion, see the [Fusion Guide (light spoilers)](Fusion-Guide.md).
