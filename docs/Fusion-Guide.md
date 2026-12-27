@@ -18,7 +18,7 @@ Beasts can develop in several directions, from woodland creatures associated wit
 
 ## Beast-Warrior
 
-Beast-Warriors combine the physical strength and instincts of Beasts with the fighting abilities of Warriors. Many originate from fusions involving those two types, although they retain their own distinct identity rather than automatically behaving as either. Certain Beast-Warriors have their own opportunities for further development.
+Beast-Warriors combine the physical strength and instincts of Beasts with the fighting abilities of Warriors. Many originate from fusions involving those two types, although they retain their own distinct identity rather than automatically behaving as either. Certain Beast-Warriors have their own opportunities for further development, including combining with particularly powerful demonic beasts.
 
 ## Dinosaur
 
@@ -34,7 +34,7 @@ Fairies are predominantly associated with the Sun and represent divinity, holine
 
 ## Fiend
 
-Fiend fusions often represent corruption, possession or the granting of demonic power. They can transform Warriors, Beasts and even Plants into darker, more powerful forms. Fiends are predominantly associated with the Moon, although their fusions extend beyond demonic themes into magic and elemental powers.
+Fiend fusions often represent corruption, possession or the granting of demonic power. They can transform Warriors, Beasts and even Plants into darker, more powerful forms. Fiends are predominantly associated with the Moon, although their fusions extend beyond demonic themes into magic and elemental powers. Some demonic beasts can develop further through more specialised martial ingredients.
 
 ## Fish
 
