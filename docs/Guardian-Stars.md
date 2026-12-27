@@ -33,3 +33,5 @@ The affinities below describe how I interpret the Stars in Reforged. They’re t
 | ♆ Neptune | Water | Water, aquatic environments and the creatures that inhabit them |
 
 For an idea of how these themes influence fusion, see the [Fusion Guide (light spoilers)](Fusion-Guide.md).
+
+To search monster characteristics and filter by Guardian Star, see the [Characteristics Guide (moderate spoilers)](../reference/Characteristics-Guide.md).
