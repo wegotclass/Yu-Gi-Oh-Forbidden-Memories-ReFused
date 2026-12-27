@@ -1,6 +1,6 @@
 # Yu-Gi-Oh! Forbidden Memories: Reforged
 
-[Downloads](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/releases) · [Installation](docs/Installation.md) · [What's changed](docs/Changes-from-Vanilla.md) · [Guardian Stars](docs/Guardian-Stars.md) · [Fusion Guide (light spoilers)](docs/Fusion-Guide.md) · [Fusion Catalogue (spoilers)](reference/README.md)
+[Downloads](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/releases) · [Installation](docs/Installation.md) · [What's changed](docs/Changes-from-Vanilla.md) · [Guardian Stars](docs/Guardian-Stars.md) · [Fusion Guide (light spoilers)](docs/Fusion-Guide.md) · [Characteristics Guide (moderate spoilers)](reference/Characteristics-Guide.md) · [Fusion Catalogue (full spoilers)](reference/README.md)
 
 I wanted to bring back the feeling of discovering fusions for the first time, while keeping the monsters, rules and familiar feel of the original game.
 
@@ -35,7 +35,9 @@ If you've encountered a bug, please [raise an issue on GitHub](https://github.co
 
 For thematic fusion advice without specific results, see the [Fusion Guide (light spoilers)](docs/Fusion-Guide.md).
 
-Use the [reference section (spoilers)](reference/README.md) if you'd like to explore the full list of fusions available in Reforged.
+Use the [Characteristics Guide (moderate spoilers)](reference/Characteristics-Guide.md) to look up which monsters share particular characteristics, without revealing exact fusion recipes.
+
+Use the [Fusion Catalogue (full spoilers)](reference/README.md) if you'd like to explore the full list of fusions available in Reforged.
 
 ## Credits
 
