@@ -1,6 +1,6 @@
 # Yu-Gi-Oh! Forbidden Memories: Reforged
 
-[Downloads](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/releases) · [Installation](docs/Installation.md) · [What's changed](docs/Changes-from-Vanilla.md) · [Guardian Stars](docs/Guardian-Stars.md) · [Fusion Catalogue (spoilers)](reference/README.md)
+[Downloads](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/releases) · [Installation](docs/Installation.md) · [What's changed](docs/Changes-from-Vanilla.md) · [Guardian Stars](docs/Guardian-Stars.md) · [Fusion Guide (light spoilers)](docs/Fusion-Guide.md) · [Fusion Catalogue (spoilers)](reference/README.md)
 
 I wanted to bring back the feeling of discovering fusions for the first time, while keeping the monsters, rules and familiar feel of the original game.
 
@@ -32,6 +32,8 @@ If you have any questions, feedback or suggestions, come and join the [Yu-Gi-Oh!
 If you've encountered a bug, please [raise an issue on GitHub](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/issues) so I can investigate and keep track of it.
 
 ## Optional gameplay references
+
+For thematic fusion advice without specific results, see the [Fusion Guide (light spoilers)](docs/Fusion-Guide.md).
 
 Use the [reference section (spoilers)](reference/README.md) if you'd like to explore the full list of fusions available in Reforged.
 
