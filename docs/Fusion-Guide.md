@@ -2,7 +2,7 @@
 
 **Light spoilers**
 
-One of my aims with Reforged was to make fusion more intuitive, whilst allowing players to discover their own routes through the game and build decks around themes that appeal to them.
+One of my aims with ReFused was to make fusion more intuitive, whilst allowing players to discover their own routes through the game and build decks around themes that appeal to them.
 
 Monster types, Guardian Stars and characteristics all play a part in determining which monsters can fuse. A monster's role in fusion isn't necessarily limited to its printed type.
 
@@ -28,7 +28,7 @@ Dinosaur fusions explore the evolution of prehistoric creatures into larger and 
 
 ## Dragon
 
-Dragons have some of the most varied progression routes in Reforged, with different paths exploring holy, demonic, fiery, aquatic and electrical powers. Guardian Stars can play an important role in determining which direction a Dragon develops. Warriors, Fairies, Fiends and Machines are all worth experimenting with.
+Dragons have some of the most varied progression routes in ReFused, with different paths exploring holy, demonic, fiery, aquatic and electrical powers. Guardian Stars can play an important role in determining which direction a Dragon develops. Warriors, Fairies, Fiends and Machines are all worth experimenting with.
 
 ## Fairy
 
@@ -80,7 +80,7 @@ Thunder monsters represent lightning and electrical energy, associated with Plut
 
 ## Warrior
 
-Warriors are among the most versatile monsters in Reforged. They can acquire new abilities through magic, elemental powers, mechanical enhancement or demonic corruption. Characteristics such as whether a Warrior is armed or unarmed, and the nature of their physical body, can influence their development.
+Warriors are among the most versatile monsters in ReFused. They can acquire new abilities through magic, elemental powers, mechanical enhancement or demonic corruption. Characteristics such as whether a Warrior is armed or unarmed, and the nature of their physical body, can influence their development.
 
 ## Winged Beast
 
