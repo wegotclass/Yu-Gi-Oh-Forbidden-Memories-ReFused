@@ -6,6 +6,8 @@ One of my aims with Reforged was to make fusion more intuitive, whilst allowing 
 
 Monster types, Guardian Stars and characteristics all play a part in determining which monsters can fuse. A monster's role in fusion isn't necessarily limited to its printed type.
 
+Most fusion routes require the resulting monster to have a higher ATK than both ingredients, although certain defensive monsters follow a similar principle using DEF instead.
+
 The following guide gives an idea of the themes behind each monster type without revealing specific fusion results.
 
 ## Aqua
@@ -14,15 +16,15 @@ Aqua monsters represent a wide variety of creatures that inhabit the water. They
 
 ## Beast
 
-Beasts can develop in several directions, from woodland creatures associated with Jupiter to ferocious, demonic beasts. Warriors can introduce martial abilities, whilst Machines can enhance their natural strength with mechanical components. Plants, magic and elemental powers offer further opportunities to develop a Beast-based deck.
+Beasts can develop in several directions, from woodland creatures associated with Jupiter to powerful demonic beasts. Warriors can introduce martial abilities, whilst Machines can enhance their natural strength. Plants, ethereal magic and demonic powers provide distinct routes for developing a Beast-based deck.
 
 ## Beast-Warrior
 
-Beast-Warriors combine the physical strength and instincts of Beasts with the fighting abilities of Warriors. Many originate from fusions involving those two types, although they retain their own distinct identity rather than automatically behaving as either. Certain Beast-Warriors have their own opportunities for further development.
+Beast-Warriors combine the physical strength and instincts of Beasts with the fighting abilities of Warriors. They retain their own identity in fusion and can play an important role in the later development of powerful monsters, particularly demonic beasts.
 
 ## Dinosaur
 
-Dinosaur fusions explore the development of prehistoric creatures into larger and more powerful forms. Reptiles are particularly useful companions, with their Guardian Stars influencing the direction of evolution. Dinosaurs can also develop through martial, mechanical and elemental influences.
+Dinosaur fusions explore the evolution of prehistoric creatures into larger and more powerful forms, including Dragons. Reptiles are particularly useful companions, with their Guardian Stars influencing the direction of evolution. Dinosaurs can also play an important role in developing powerful thunder-based monsters.
 
 ## Dragon
 
@@ -34,7 +36,7 @@ Fairies are predominantly associated with the Sun and represent divinity, holine
 
 ## Fiend
 
-Fiend fusions often represent corruption, possession or the granting of demonic power. They can transform Warriors, Beasts and even Plants into darker, more powerful forms. Fiends are predominantly associated with the Moon, although their fusions extend beyond demonic themes into magic and elemental powers.
+Fiend fusions often represent corruption, possession or the granting of demonic power. Beasts can develop into increasingly powerful demonic creatures, with Beast-Warriors offering further opportunities for progression. Fiends also complement Warriors, Plants and Machines, whilst dark magic provides alternative routes towards some of the most powerful Fiends.
 
 ## Fish
 
@@ -74,7 +76,7 @@ Spellcaster fusions often represent the sharing, development or absorption of ma
 
 ## Thunder
 
-Thunder monsters represent lightning and electrical energy, associated with Pluto. Rather than being limited to their own type, they can provide electrical power to a wide variety of other monsters, including Dragons, Spellcasters, Fiends and aquatic creatures. Other Pluto-aligned monsters can also contribute to these fusion routes.
+Thunder monsters represent lightning and electrical energy, associated with Pluto. Dragons, Dinosaurs, Spellcasters and aquatic creatures offer different opportunities to harness this power. Other monsters associated with Pluto can often fulfil a similar role in fusion.
 
 ## Warrior
 

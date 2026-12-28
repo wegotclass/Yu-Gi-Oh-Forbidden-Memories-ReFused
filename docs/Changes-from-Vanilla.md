@@ -14,13 +14,13 @@ If you'd like to see which monsters qualify for particular fusion characteristic
 
 ## Guardian Stars
 
-I've adjusted the Guardian Stars of most monsters to better reflect the theme of each card. Guardian Stars now play a greater role in determining which monsters can fuse together. When a fusion calls for a Guardian Star, it is the first Star listed on the card that counts.
+I've adjusted the Guardian Stars of most monsters to better reflect the theme of each card. Guardian Stars now play a greater role in determining which monsters can fuse together. When a fusion calls for a Guardian Star, it is normally the first Star listed on the card that counts.
 
 ## Card drops
 
 I've merged and adjusted the card pools for each opponent across all duel ranks. You can now win the same cards from that opponent regardless of your rank, so your playstyle no longer locks you out of certain rewards.
 
-Every monster in the game is now available as a drop from at least one opponent.
+Every monster in the game is now available as a drop from at least one opponent. Ritual Spell cards have been removed from opponent rewards; Ritual Monsters remain obtainable through drops and, where applicable, fusion.
 
 ## Card accessibility
 
