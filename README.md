@@ -2,7 +2,7 @@
 
 [Downloads](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-ReFused/releases) · [Installation](docs/Installation.md) · [What's changed](docs/Changes-from-Vanilla.md) · [Guardian Stars](docs/Guardian-Stars.md) · [Fusion Guide (light spoilers)](docs/Fusion-Guide.md) · [Characteristics Guide (moderate spoilers)](reference/Characteristics-Guide.md) · [Fusion Catalogue (full spoilers)](reference/README.md)
 
-ReFused is a fan-made mod for [Yu-Gi-Oh! Forbidden Memories Recompiled](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled), with a focus on replayability, deck building, experimentation and the discovery of new fusions — all while keeping the feel of the original game.
+ReFused (formerly Reforged) is a fan-made mod for [Yu-Gi-Oh! Forbidden Memories Recompiled](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled), with a focus on replayability, deck building, experimentation and the discovery of new fusions — all while keeping the feel of the original game.
 
 The main aim of the project is to provide more viable routes through the game, give every card and monster type potential value and allow players to make use of some of the monsters that were previously inaccessible.
 
@@ -14,7 +14,7 @@ Read more about the [changes from the original game](docs/Changes-from-Vanilla.m
 
 You'll need Yu-Gi-Oh! Forbidden Memories Recompiled and your own compatible original game disc image. ReFused is a free mod, not a standalone game or a PS1 patch.
 
-On the [Releases page](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-ReFused/releases), open the latest release and choose the **ReFused mod ZIP** under **Assets**, not either of GitHub's **Source code** archives. Check the release notes for tested versions and platforms.
+On the [Releases page](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-ReFused/releases), open the latest release and choose the mod ZIP under **Assets** (`fm-reforged.zip` for v1.0.0; `fm-refused.zip` for v1.0.1 when available), not either of GitHub's **Source code** archives. Check the release notes for tested versions and platforms.
 
 - [Installation — Windows, Linux, macOS and Android](docs/Installation.md)
 - [Updating ReFused](docs/Updating.md)
