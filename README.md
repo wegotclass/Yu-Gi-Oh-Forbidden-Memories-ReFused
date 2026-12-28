@@ -38,7 +38,7 @@ Reforged is compatible with all the mods shipped with Recompiled. At the time of
 
 I recommend disabling **Drop Missing Cards**, as Reforged already has its own drop pools that make every monster in the original game obtainable.
 
-I tend to play with anywhere between 5 and 15 card drops per duel, depending on how I'm feeling, and switch between having the Fusion Helper on and off depending on what I fancy.
+I tend to play with 5–15 card drops per duel, with or without the Fusion Helper, depending on what I fancy.
 
 It's entirely up to you how you want to play.
 
