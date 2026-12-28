@@ -23,6 +23,25 @@ On the [Releases page](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories
 - [Installation — Windows, Linux, macOS and Android](docs/Installation.md)
 - [Updating Reforged](docs/Updating.md)
 
+## How I play Reforged
+
+I've tried to make version 1.0 as compatible as possible with other mods by limiting the changes to fusions, card drops, Guardian Stars and fusion hints.
+
+Reforged is compatible with all the mods shipped with Recompiled. At the time of writing, these include:
+
+- 3D Monsters
+- HD Card Pack
+- Yamyi Mods
+- AI Hard Mode
+- Hand Camera
+- Drop Missing Cards
+
+I recommend disabling **Drop Missing Cards**, as Reforged already has its own drop pools that make every monster in the original game obtainable.
+
+I tend to play with anywhere between 5 and 15 card drops per duel, depending on how I'm feeling, and switch between having the Fusion Helper on and off depending on what I fancy.
+
+It's entirely up to you how you want to play.
+
 ## Feedback, Questions and Bug Reports
 
 I'm always interested in hearing your thoughts on Reforged and how it could be improved.
