@@ -1,4 +1,4 @@
-# Reforged v1.0.0 — draft release notes
+# Reforged v1.0.0 — release notes
 
 The first public version of Reforged brings redesigned fusion progression to the original roster, with new paths to powerful monsters and more opportunities to develop themed decks.
 
@@ -7,7 +7,7 @@ The first public version of Reforged brings redesigned fusion progression to the
 - In-game fusion hints.
 - Opponent drop pools unified across duel ranks; every original monster is obtainable through drops.
 - Ritual Spell drops removed.
-- Three optional spoiler-tiered guides: [Fusion Guide (light spoilers)](docs/Fusion-Guide.md), [Characteristics Guide (moderate spoilers)](reference/Characteristics-Guide.md) and [Fusion Catalogue (full spoilers)](reference/README.md).
+- Three optional spoiler-tiered guides: [Fusion Guide (light spoilers)](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/blob/main/docs/Fusion-Guide.md), [Characteristics Guide (moderate spoilers)](https://wegotclass.github.io/Yu-Gi-Oh-Forbidden-Memories-Reforged/Characteristics-Guide.html) and [Fusion Catalogue (full spoilers)](https://wegotclass.github.io/Yu-Gi-Oh-Forbidden-Memories-Reforged/Fusion-Catalogue.html).
 
 This is a data-only mod for Yu-Gi-Oh! Forbidden Memories Recompiled. Recipe cards, Trader packs, native hooks, hybrid types and new cards are not included.
 
@@ -15,4 +15,4 @@ This is a data-only mod for Yu-Gi-Oh! Forbidden Memories Recompiled. Recipe card
 
 Download asset: `fm-reforged.zip`. Remove the entire old Reforged mod before installing.
 
-Created by WeGotClass. See CREDITS.md for acknowledgements.
+Created by WeGotClass. See [credits and acknowledgements](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/blob/main/CREDITS.md).
