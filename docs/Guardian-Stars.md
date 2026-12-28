@@ -6,7 +6,7 @@ Every monster has two Guardian Stars. In battle, the Star you choose matters. Fo
 
 The monster with the advantage gains **500 ATK and 500 DEF** for that battle. Each arrow points to the Star that the previous Star beats. Stars from different cycles have no advantage over one another.
 
-The affinities below describe how I interpret the Stars in Reforged. They’re themes, not monster types or attributes.
+The affinities below describe how I interpret the Stars in ReFused. They’re themes, not monster types or attributes.
 
 ## Magical Guardian Stars
 
