@@ -4,7 +4,7 @@
 
 > **Version 1.0.0 reference.** Matches the owner-tested gameplay data.
 
-[Open the Characteristics Guide in your browser](https://wegotclass.github.io/Yu-Gi-Oh-Forbidden-Memories-Reforged/Characteristics-Guide.html)
+[Open the Characteristics Guide in your browser](https://wegotclass.github.io/Yu-Gi-Oh-Forbidden-Memories-Refused/Characteristics-Guide.html)
 
 Alternatively, [download the Characteristics Guide (HTML)](Characteristics-Guide.html) and open it offline in your browser.
 
