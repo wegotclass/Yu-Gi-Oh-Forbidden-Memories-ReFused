@@ -16,7 +16,7 @@ The v1.0.0 candidate declares mod API 9. Check the Reforged release notes for th
 
 Once the original game runs, download **`fm-reforged.zip`** under **Assets** on the [Releases page](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Reforged/releases). Skip the **Source code** downloads.
 
-- **Windows:** Extract the ZIP into a subfolder of your mods folder named `fm-reforged` so that `mod.json` sits directly inside that folder. Restart the game.
+- **Windows:** In **Game → Mods**, use **Open mods folder** to locate your mods folder. Extract the ZIP into a subfolder named `fm-reforged` so that `mod.json` sits directly inside that folder. Restart the game.
 - **Android:** Leave the ZIP intact. Open **Game → Mods → Import mod...** and select the ZIP.
 
 In **Game → Mods**, enable Reforged and apply your changes. Check that **FM: Reforged** is displayed and that its version matches the release you downloaded. For your first run, disable other mods that change fusions, card data or rewards so they don't override Reforged.
