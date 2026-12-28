@@ -1,18 +1,18 @@
 # Credits and acknowledgements
 
-## Reforged
+## ReFused
 
 **Created and designed by WeGotClass**
 
 Game design, creative direction, gameplay balancing and playtesting by WeGotClass.
 
-Reforged was developed with AI assistance from ChatGPT, supporting technical implementation, data analysis, testing, research and documentation. All creative direction and final design decisions remain with WeGotClass.
+ReFused was developed with AI assistance from ChatGPT, supporting technical implementation, data analysis, testing, research and documentation. All creative direction and final design decisions remain with WeGotClass.
 
 ## Yu-Gi-Oh! Forbidden Memories Recompiled
 
-Thank you to Unchiga for creating Yu-Gi-Oh! Forbidden Memories Recompiled and to krystalgamer for taking over its maintenance from Unchiga. Thank you to everyone who contributes to the project and to the authors of memories-decomp for the work that made Reforged possible.
+Thank you to Unchiga for creating Yu-Gi-Oh! Forbidden Memories Recompiled and to krystalgamer for taking over its maintenance from Unchiga. Thank you to everyone who contributes to the project and to the authors of memories-decomp for the work that made ReFused possible.
 
-Thank you to the Yu-Gi-Oh! Forbidden Memories Recompiled Discord community for the inspiration. Special thanks to Varlinx for their *More Fusions* mod, a particular source of inspiration for Reforged.
+Thank you to the Yu-Gi-Oh! Forbidden Memories Recompiled Discord community for the inspiration. Special thanks to Varlinx for their *More Fusions* mod, a particular source of inspiration for ReFused.
 
 - [Yu-Gi-Oh! Forbidden Memories Recompiled project](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled)
 
