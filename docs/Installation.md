@@ -2,7 +2,7 @@
 
 ReFused is a mod for [Yu-Gi-Oh! Forbidden Memories Recompiled](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled). You'll need your own compatible original game disc image.
 
-Already have ReFused installed? Follow [Updating](Updating.md) instead.
+Already have FM: Reforged or FM: ReFused installed? Follow [Updating](Updating.md) instead.
 
 ## Install Yu-Gi-Oh! Forbidden Memories Recompiled
 
