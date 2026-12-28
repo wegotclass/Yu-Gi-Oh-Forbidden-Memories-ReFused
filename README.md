@@ -14,7 +14,7 @@ Read more about the [changes from the original game](docs/Changes-from-Vanilla.m
 
 You'll need Yu-Gi-Oh! Forbidden Memories Recompiled and your own compatible original game disc image. ReFused is a free mod, not a standalone game or a PS1 patch.
 
-On the [Releases page](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-ReFused/releases), open the latest release and choose the mod ZIP under **Assets** (`fm-reforged.zip` for v1.0.0; `fm-refused.zip` for v1.0.1 when available), not either of GitHub's **Source code** archives. Check the release notes for tested versions and platforms.
+On the [Releases page](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-ReFused/releases), open the latest release and choose **`fm-refused.zip`** under **Assets**, not either of GitHub's **Source code** archives. Check the release notes for tested versions and platforms.
 
 - [Installation — Windows, Linux, macOS and Android](docs/Installation.md)
 - [Updating ReFused](docs/Updating.md)
