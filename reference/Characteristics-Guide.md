@@ -2,9 +2,9 @@
 
 **Moderate spoilers** — this guide reveals which monsters qualify for fusion-relevant characteristics and families, but does not reveal exact fusion combinations or results.
 
-> **v1.0.0 candidate reference.** Generated from R0260; final release acceptance pending.
+> **Version 1.0.0 reference.** Matches the owner-tested gameplay data.
 
-[Open the Characteristics Guide in your browser](https://wegotclass.github.io/Yu-Gi-Oh-Forbidden-Memories-Reforged/Characteristics-Guide.html) — available when v1.0.0 is published.
+[Open the Characteristics Guide in your browser](https://wegotclass.github.io/Yu-Gi-Oh-Forbidden-Memories-Reforged/Characteristics-Guide.html)
 
 Alternatively, [download the Characteristics Guide (HTML)](Characteristics-Guide.html) and open it offline in your browser.
 
@@ -15,4 +15,3 @@ A monster's characteristics indicate eligibility, not a guaranteed fusion. Its p
 - [Fusion Guide (light spoilers)](../docs/Fusion-Guide.md) — thematic advice without specific recipes.
 - [Fusion Catalogue (full spoilers)](README.md) — exact fusion combinations and results when available.
 
-<!-- Candidate data regenerated from R0260. Final browser and acceptance checks pending. -->
