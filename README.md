@@ -56,7 +56,7 @@ Use the [Characteristics Guide (moderate spoilers)](https://wegotclass.github.io
 
 Use the [Fusion Catalogue (full spoilers)](https://wegotclass.github.io/Yu-Gi-Oh-Forbidden-Memories-Reforged/Fusion-Catalogue.html) if you'd like to explore the full list of fusions available in Reforged.
 
-Both interactive guides will open directly in your browser when v1.0.0 is published. Offline copies are also available from the [Characteristics Guide reference](reference/Characteristics-Guide.md) and [Fusion Catalogue reference](reference/README.md).
+If either interactive guide is unavailable in your browser, offline copies are available from the [Characteristics Guide reference](reference/Characteristics-Guide.md) and [Fusion Catalogue reference](reference/README.md).
 
 ## Credits
 
