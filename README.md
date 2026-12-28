@@ -23,7 +23,7 @@ On the [Releases page](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories
 
 I've tried to make version 1.0 as compatible as possible with other mods by limiting the changes to fusions, card drops, Guardian Stars and fusion hints.
 
-Reforged is compatible with all the mods shipped with Recompiled. At the time of writing, these include:
+Reforged is compatible with the following mods shipped with Recompiled:
 
 - 3D Monsters
 - HD Card Pack
@@ -33,6 +33,8 @@ Reforged is compatible with all the mods shipped with Recompiled. At the time of
 - Drop Missing Cards
 
 I recommend disabling **Drop Missing Cards**, as Reforged already has its own drop pools that make every monster in the original game obtainable.
+
+More recent Recompiled builds also include **Reward Pool Selector**. Reforged already unifies the reward pools for each opponent, so there is no need to enable it. I haven't specifically tested this mod with Reforged.
 
 I tend to play with 5–15 card drops per duel, with or without the Fusion Helper, depending on what I fancy.
 
