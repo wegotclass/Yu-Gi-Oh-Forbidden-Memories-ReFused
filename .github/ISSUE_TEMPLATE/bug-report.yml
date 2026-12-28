@@ -4,7 +4,7 @@ title: "[Bug]: "
 body:
   - type: markdown
     attributes:
-      value: Please search existing Issues first. For setup problems, check the [installation guide](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Refused/blob/main/docs/Installation.md) and [updating guide](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Refused/blob/main/docs/Updating.md). Do not attach original game files, personal information or unnecessary files.
+      value: Please search existing Issues first. For setup problems, check the [installation guide](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-ReFused/blob/main/docs/Installation.md) and [updating guide](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-ReFused/blob/main/docs/Updating.md). Do not attach original game files, personal information or unnecessary files.
   - type: input
     id: refused-version
     attributes:
