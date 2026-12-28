@@ -7,7 +7,7 @@ The first public version of Reforged brings redesigned fusion progression to the
 - In-game fusion hints.
 - Opponent drop pools unified across duel ranks; every original monster is obtainable through drops.
 - Ritual Spell drops removed.
-- Three optional spoiler-tiered guides.
+- Three optional spoiler-tiered guides: [Fusion Guide (light spoilers)](docs/Fusion-Guide.md), [Characteristics Guide (moderate spoilers)](reference/Characteristics-Guide.md) and [Fusion Catalogue (full spoilers)](reference/README.md).
 
 This is a data-only mod for Yu-Gi-Oh! Forbidden Memories Recompiled. Recipe cards, Trader packs, native hooks, hybrid types and new cards are not included.
 
