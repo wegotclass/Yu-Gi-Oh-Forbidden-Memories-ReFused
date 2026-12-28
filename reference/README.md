@@ -12,4 +12,4 @@ Alternatively, [download the Fusion Catalogue (HTML)](Fusion-Catalogue.html) and
 
 Browse by monster type or search by name, card number, attribute, Guardian Stars, ATK and DEF. Other card combinations are listed separately at the bottom.
 
-> Version 1.0.0 reference: matches the owner-tested fusion network.
+> Version 1.0.1 reference: matches the fusion network, unchanged from owner-tested v1.0.0.
