@@ -6,7 +6,7 @@ Already have Reforged installed? Follow [Updating](Updating.md) instead.
 
 ## Install Yu-Gi-Oh! Forbidden Memories Recompiled
 
-The v1.0.0 candidate declares mod API 9. Check the Reforged release notes for the Recompiled versions actually tested; a matching API alone does not guarantee compatibility. Use the [official Yu-Gi-Oh! Forbidden Memories Recompiled releases](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/releases) and the project's documentation for your platform:
+Version 1.0.0 requires mod API 9. Check the Reforged release notes for the Recompiled versions actually tested; a matching API alone does not guarantee compatibility. Use the [official Yu-Gi-Oh! Forbidden Memories Recompiled releases](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/releases) and the project's documentation for your platform:
 
 - [Windows and Linux setup](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/blob/master/README.md#play)
 - [macOS build guide (Apple Silicon)](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/blob/master/notes/macos-build.md)
