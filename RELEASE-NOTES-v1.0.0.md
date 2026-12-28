@@ -11,6 +11,8 @@ The first public version of Reforged brings redesigned fusion progression to the
 
 This is a data-only mod for Yu-Gi-Oh! Forbidden Memories Recompiled. Recipe cards, Trader packs, native hooks, hybrid types and new cards are not included.
 
-**Compatibility:** candidate manifest requires mod API 9. Exact tested Windows/Android versions and runtime status must be confirmed before publication. Remove the entire old Reforged mod before installing.
+**Compatibility:** requires mod API 9. Owner-tested on Windows and Android with Recompiled v0.3.0 through the preview builds available at the time of testing (December 2026), including clean installation/update, save/load and rollback. Earlier versions, Linux and macOS have not been validated. Disable Drop Missing Cards to use the Reforged drop pools.
+
+Download asset: `fm-reforged.zip`. Remove the entire old Reforged mod before installing.
 
 Created by WeGotClass. See CREDITS.md for acknowledgements.
