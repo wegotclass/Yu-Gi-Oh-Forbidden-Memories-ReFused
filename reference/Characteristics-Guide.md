@@ -2,7 +2,7 @@
 
 **Moderate spoilers** — this guide reveals which monsters qualify for fusion-relevant characteristics and families, but does not reveal exact fusion combinations or results.
 
-> **Version 1.0.0 reference.** Matches the owner-tested gameplay data.
+> **Version 1.0.1 reference.** Gameplay data unchanged from owner-tested v1.0.0.
 
 [Open the Characteristics Guide in your browser](https://wegotclass.github.io/Yu-Gi-Oh-Forbidden-Memories-ReFused/Characteristics-Guide.html)
 
