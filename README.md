@@ -54,9 +54,11 @@ If you've encountered a bug, please [raise an issue on GitHub](https://github.co
 
 For thematic fusion advice without specific results, see the [Fusion Guide (light spoilers)](docs/Fusion-Guide.md).
 
-Use the [Characteristics Guide (moderate spoilers)](reference/Characteristics-Guide.md) to look up which monsters share particular characteristics, without revealing exact fusion recipes.
+Use the [Characteristics Guide (moderate spoilers)](https://wegotclass.github.io/Yu-Gi-Oh-Forbidden-Memories-Reforged/Characteristics-Guide.html) to look up which monsters share particular characteristics, without revealing exact fusion recipes.
 
-Use the [Fusion Catalogue (full spoilers)](reference/README.md) if you'd like to explore the full list of fusions available in Reforged.
+Use the [Fusion Catalogue (full spoilers)](https://wegotclass.github.io/Yu-Gi-Oh-Forbidden-Memories-Reforged/Fusion-Catalogue.html) if you'd like to explore the full list of fusions available in Reforged.
+
+Both interactive guides will open directly in your browser when v1.0.0 is published. Offline copies are also available from the [Characteristics Guide reference](reference/Characteristics-Guide.md) and [Fusion Catalogue reference](reference/README.md).
 
 ## Credits
 
