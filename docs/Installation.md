@@ -14,7 +14,7 @@ Version 1.0.1 requires mod API 9. Check the ReFused release notes for the Recomp
 
 ## Install ReFused
 
-Once the original game runs, download **`fm-refused.zip`** under **Assets** on the [Releases page](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-Refused/releases). Skip the **Source code** downloads.
+Once the original game runs, download **`fm-refused.zip`** under **Assets** on the [Releases page](https://github.com/wegotclass/Yu-Gi-Oh-Forbidden-Memories-ReFused/releases). Skip the **Source code** downloads.
 
 - **Windows:** In **Game → Mods**, use **Open mods folder** to locate your mods folder. Extract the ZIP into a subfolder named `fm-refused` so that `mod.json` sits directly inside that folder. Restart the game.
 - **Android:** Leave the ZIP intact. Open **Game → Mods → Import mod...** and select the ZIP.
