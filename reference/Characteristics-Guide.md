@@ -4,9 +4,9 @@
 
 > **v1.0.0 candidate reference.** Generated from R0260; final release acceptance pending.
 
-[Download the Characteristics Guide (HTML)](Characteristics-Guide.html)
+[Open the Characteristics Guide in your browser](https://wegotclass.github.io/Yu-Gi-Oh-Forbidden-Memories-Reforged/Characteristics-Guide.html) — available when v1.0.0 is published.
 
-On the HTML file's GitHub page, use the download button, then open the downloaded file in a web browser. It works offline and does not require a separate website.
+Alternatively, [download the Characteristics Guide (HTML)](Characteristics-Guide.html) and open it offline in your browser.
 
 Search for a monster by name or card number, select one or more characteristics, and filter by printed type, attribute, Guardian Stars, ATK and DEF. You can sort by monster name, card number, printed type, ATK or DEF.
 
