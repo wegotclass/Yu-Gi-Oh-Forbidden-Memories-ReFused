@@ -6,7 +6,7 @@ For thematic advice without specific fusion results, see the [Fusion Guide (ligh
 
 To look up monster characteristics without revealing exact recipes, see the [Characteristics Guide (moderate spoilers)](Characteristics-Guide.md).
 
-[Open the Fusion Catalogue in your browser](https://wegotclass.github.io/Yu-Gi-Oh-Forbidden-Memories-Refused/Fusion-Catalogue.html)
+[Open the Fusion Catalogue in your browser](https://wegotclass.github.io/Yu-Gi-Oh-Forbidden-Memories-ReFused/Fusion-Catalogue.html)
 
 Alternatively, [download the Fusion Catalogue (HTML)](Fusion-Catalogue.html) and open it offline in your browser.
 
